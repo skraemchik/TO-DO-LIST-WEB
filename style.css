@@ -498,3 +498,111 @@ footer {
         padding: 5px;
     }
 }
+
+
+@media (max-width: 480px) {
+    header {
+        padding: 1.2rem 1rem;
+    }
+
+    .header-content {
+        gap: 0.75rem;
+    }
+
+    .brand {
+        gap: 0.65rem;
+        min-width: 0;
+    }
+
+    .app-icon {
+        width: 40px;
+        height: 40px;
+        flex: 0 0 40px;
+        padding: 4px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 1.45rem;
+        line-height: 1.15;
+    }
+
+    .theme-toggle {
+        width: 44px;
+        height: 44px;
+        flex: 0 0 44px;
+    }
+
+    main {
+        padding: 0.75rem;
+    }
+
+    .main-container {
+        gap: 1rem;
+    }
+
+    .task-section {
+        padding: 1rem;
+    }
+
+    .input-container {
+        gap: 0.6rem;
+    }
+
+    #task-input {
+        min-width: 0;
+        padding: 0.85rem;
+    }
+
+    .add-button {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+    }
+
+    .filters {
+        justify-content: flex-start;
+        gap: 0.4rem;
+    }
+
+    .filter-btn {
+        padding: 0.45rem 0.65rem;
+        font-size: 0.82rem;
+    }
+
+    .task-list {
+        gap: 0.7rem;
+    }
+
+    .task-item {
+        gap: 0.65rem;
+        padding: 0.8rem;
+    }
+
+    .task-checkbox {
+        width: 28px;
+        height: 28px;
+    }
+
+    .delete-button {
+        padding: 0.35rem;
+    }
+
+    .stats-panel {
+        gap: 1rem;
+    }
+
+    .quote-card,
+    .stats-card,
+    .hint-card {
+        padding: 1.1rem;
+    }
+
+    .clear-button {
+        width: 100%;
+    }
+
+    footer {
+        padding: 1.25rem 1rem;
+    }
+}
