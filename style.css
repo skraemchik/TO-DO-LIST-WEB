@@ -473,3 +473,28 @@ footer {
     }
 }
 
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.app-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    background: white;
+    border-radius: 16px;
+    padding: 7px;
+    box-shadow: 0 2px 8px var(--shadow);
+}
+
+@media (max-width: 768px) {
+    .app-icon {
+        width: 46px;
+        height: 46px;
+        padding: 5px;
+    }
+}
